@@ -13,4 +13,3 @@
 
 Адрес сайта: https://anudellora.github.io/devops-docs/.
 
-[Проверочная ссылка](missing-page.md)
