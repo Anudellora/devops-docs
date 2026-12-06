@@ -12,3 +12,4 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес сайта: https://anudellora.github.io/devops-docs/.
+
